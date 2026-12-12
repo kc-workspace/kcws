@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.6.4](https://github.com/kc-workspace/kcws/compare/@kcconfigs/commitlint+v0.6.3...@kcconfigs/commitlint+v0.6.4) (2026-12-12)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @kcinternals/config-builder bumped to 0.3.7
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+    * @kcconfigs/tsconfig bumped to 2.1.6
+    * @kcconfigs/tsdown bumped to 0.4.7
+    * @kcconfigs/vitest bumped to 0.4.7
+
 ## [0.6.3](https://github.com/kc-workspace/kcws/compare/@kcconfigs/commitlint+v0.6.2...@kcconfigs/commitlint+v0.6.3) (2026-11-06)
 
 

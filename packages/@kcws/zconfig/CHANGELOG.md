@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.3.7](https://github.com/kc-workspace/kcws/compare/@kcws/zconfig+v0.3.6...@kcws/zconfig+v0.3.7) (2026-12-12)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+* **deps-dev:** bump dotenv from 18.0.9 to 18.0.10 ([#307](https://github.com/kc-workspace/kcws/issues/307)) ([587f79f](https://github.com/kc-workspace/kcws/commit/587f79f9f3e8c6ab8857137115ab199c91b63d2f))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+    * @kcconfigs/tsconfig bumped to 2.1.6
+    * @kcconfigs/tsdown bumped to 0.4.7
+    * @kcconfigs/vitest bumped to 0.4.7
+
 ## [0.3.6](https://github.com/kc-workspace/kcws/compare/@kcws/zconfig+v0.3.5...@kcws/zconfig+v0.3.6) (2026-11-06)
 
 
