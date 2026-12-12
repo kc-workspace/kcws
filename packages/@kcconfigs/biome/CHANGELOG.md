@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.3](https://github.com/kc-workspace/kcws/compare/@kcconfigs/biome+v4.2.2...@kcconfigs/biome+v4.2.3) (2026-12-12)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+
 ## [4.2.2](https://github.com/kc-workspace/kcws/compare/@kcconfigs/biome+v4.2.1...@kcconfigs/biome+v4.2.2) (2026-11-06)
 
 

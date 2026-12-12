@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.4.7](https://github.com/kc-workspace/kcws/compare/@kcconfigs/typedoc+v0.4.6...@kcconfigs/typedoc+v0.4.7) (2026-12-12)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+    * @kcconfigs/tsconfig bumped to 2.1.6
+    * @kcconfigs/tsdown bumped to 0.4.7
+    * @kcconfigs/vitest bumped to 0.4.7
+
 ## [0.4.6](https://github.com/kc-workspace/kcws/compare/@kcconfigs/typedoc+v0.4.5...@kcconfigs/typedoc+v0.4.6) (2026-11-06)
 
 

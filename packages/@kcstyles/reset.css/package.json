@@ -1,6 +1,6 @@
 {
 	"name": "@kcstyles/reset.css",
-	"version": "2.1.2",
+	"version": "2.1.3",
 	"description": "A CSS reset for consistent styling across browsers",
 	"type": "module",
 	"scripts": {

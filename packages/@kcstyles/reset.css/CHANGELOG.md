@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.3](https://github.com/kc-workspace/kcws/compare/@kcstyles/reset.css+v2.1.2...@kcstyles/reset.css+v2.1.3) (2026-12-12)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump sass-embedded from 1.105.1 to 1.108.2 ([#306](https://github.com/kc-workspace/kcws/issues/306)) ([014ab3d](https://github.com/kc-workspace/kcws/commit/014ab3d59f24ea6c588f977a33608ce77c47a00b))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @kcconfigs/tsconfig bumped to 2.1.6
+    * @kcconfigs/tsdown bumped to 0.4.7
+
 ## [2.1.2](https://github.com/kc-workspace/kcws/compare/@kcstyles/reset.css+v2.1.1...@kcstyles/reset.css+v2.1.2) (2026-11-06)
 
 
