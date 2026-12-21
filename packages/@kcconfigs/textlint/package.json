@@ -26,7 +26,7 @@
 		"@kcconfigs/tsdown": "workspace:*",
 		"@kcconfigs/vitest": "workspace:*",
 		"tsdown": "0.23.5",
-		"vitest": "5.1.0"
+		"vitest": "5.1.2"
 	},
 	"peerDependencies": {
 		"textlint": "^15.0.0"

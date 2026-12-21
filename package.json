@@ -30,8 +30,8 @@
 		"@kcconfigs/typedoc": "workspace:",
 		"@kcconfigs/vitest": "workspace:",
 		"@ls-lint/ls-lint": "2.3.2",
-		"@vitest/coverage-v8": "5.1.0",
-		"@vitest/ui": "5.1.0",
+		"@vitest/coverage-v8": "5.1.2",
+		"@vitest/ui": "5.1.2",
 		"commitizen": "4.3.2",
 		"inquirer": "^12.11.1",
 		"lefthook": "2.2.2",
@@ -44,7 +44,7 @@
 		"typedoc-plugin-mdn-links": "5.1.1",
 		"typedoc-plugin-missing-exports": "4.1.4",
 		"typescript": "6.0.3",
-		"vitest": "5.1.0"
+		"vitest": "5.1.2"
 	},
 	"config": {
 		"commitizen": {
