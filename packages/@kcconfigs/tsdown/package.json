@@ -19,7 +19,7 @@
 		"@kcinternals/config-builder": "workspace:*",
 		"publint": "0.3.25",
 		"tsdown": "0.23.11",
-		"unplugin-unused": "0.5.7",
+		"unplugin-unused": "0.6.0",
 		"unrun": "0.3.1"
 	},
 	"devDependencies": {
@@ -31,7 +31,7 @@
 		"@arethetypeswrong/core": "^0.18.0",
 		"publint": "^0.3.0",
 		"tsdown": "^0.23.0",
-		"unplugin-unused": "^0.5.0",
+		"unplugin-unused": "^0.5.0 || ^0.6.0",
 		"unrun": "^0.3.0"
 	},
 	"peerDependenciesMeta": {

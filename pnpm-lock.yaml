@@ -305,7 +305,7 @@ importers:
         version: link:../vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -355,7 +355,7 @@ importers:
         version: link:../vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -395,10 +395,10 @@ importers:
         version: 0.3.25
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       unplugin-unused:
-        specifier: 0.5.7
-        version: 0.5.7(esbuild@0.28.2)(rolldown@1.2.8)(vite@8.2.2)
+        specifier: 0.6.0
+        version: 0.6.0(esbuild@0.28.2)(rolldown@1.2.8)(vite@8.2.2)
       unrun:
         specifier: 0.3.1
         version: 0.3.1
@@ -463,7 +463,7 @@ importers:
         version: link:../vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -497,7 +497,7 @@ importers:
         version: link:../../@kctypes/generic
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
 
   packages/@kcexamples/starter:
     devDependencies:
@@ -518,7 +518,7 @@ importers:
         version: link:../../@kcconfigs/vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -536,7 +536,7 @@ importers:
         version: link:../../@kcconfigs/tsconfig
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -560,7 +560,7 @@ importers:
         version: 1.108.2
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
 
   packages/@kctools/bun-lit: {}
 
@@ -598,7 +598,7 @@ importers:
         version: link:../../@kcconfigs/vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -650,7 +650,7 @@ importers:
         version: link:../../@kcconfigs/vitest
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -686,7 +686,7 @@ importers:
         version: 1.9.1
       tsdown:
         specifier: 0.23.11
-        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+        version: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.2.2)
@@ -3239,10 +3239,6 @@ packages:
   emoji-regex@9.2.2:
     resolution: {integrity: sha512-L18DaJsXSUk2+42pv8mLs5jJT2hqFkFE4j21wOmgbUqsZ2hL72NsUU785g9RXgo3s0ZNgVl42TiHp3ZtOv/Vyg==}
 
-  empathic@2.0.1:
-    resolution: {integrity: sha512-YGRs8knHhKHVShLkFET/rWAU8kmHbOV5LwN938RHI0pljAJ1Gf6SzXsSmRaEzcXTtOOmVqJ5+WtQPL5uigY50Q==}
-    engines: {node: '>=14'}
-
   empathic@2.1.0:
     resolution: {integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==}
     engines: {node: '>=14'}
@@ -3921,9 +3917,6 @@ packages:
   joycon@3.1.1:
     resolution: {integrity: sha512-34wB/Y7MW7bzjKRjUKTa46I2Z7eV62Rkhva+KkopW7Qvv/OSWBqvkSY7vusOPrNuZcUG3tApvdVgNB8POj3SPw==}
     engines: {node: '>=10'}
-
-  js-tokens@10.0.0:
-    resolution: {integrity: sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q==}
 
   js-tokens@10.0.3:
     resolution: {integrity: sha512-hnxC4JqFGFv1VxK/R5b7j+0IrrwQlaGkMk/QDe6Ft3J58/5EPrsIMuvjwoxGwtemG98IKH0XtgE1nBOxfImggA==}
@@ -5826,9 +5819,9 @@ packages:
     resolution: {integrity: sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==}
     engines: {node: '>= 0.8'}
 
-  unplugin-unused@0.5.7:
-    resolution: {integrity: sha512-quvqrHs6mPhk1hjbGwMoypXfagveue+/22dtgDrEzc2K9485ZAsnVfq7iYIgv7FwooiRa6+HDaLWgK2IavN+2g==}
-    engines: {node: '>=20.19.0'}
+  unplugin-unused@0.6.0:
+    resolution: {integrity: sha512-ov+8yoEs5lyCjK7AqSUmpLuyEhtHwKtNtc1PrpwJVCNQjv+Dins4+7e1+ej57yo8lfiW/zOr9FAEmNmjgU+hFQ==}
+    engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
 
   unplugin@3.3.0:
     resolution: {integrity: sha512-qa66K+crbfyE6JK10GjvbJeRrOsuC/JpbnHctfyp/i4oBTxWOzJfRZyDiOk1PtErMFRu8JhsU/wPvOdBNWe5Rg==}
@@ -8314,7 +8307,7 @@ snapshots:
       lightningcss: 1.33.0
       postcss-load-config: 6.0.1(jiti@2.6.1)(postcss@8.5.26)(tsx@4.23.15)(yaml@2.9.0)
       rolldown: 1.5.1
-      tsdown: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+      tsdown: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
     optionalDependencies:
       postcss: 8.5.26
       sass: 1.108.2
@@ -8329,7 +8322,7 @@ snapshots:
       lightningcss: 1.33.0
       postcss-load-config: 6.0.1(jiti@2.6.1)(postcss@8.5.26)(tsx@4.23.15)(yaml@2.9.1)
       rolldown: 1.5.1
-      tsdown: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1)
+      tsdown: 0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1)
     optionalDependencies:
       postcss: 8.5.26
       sass: 1.108.2
@@ -9055,8 +9048,6 @@ snapshots:
 
   emoji-regex@9.2.2: {}
 
-  empathic@2.0.1: {}
-
   empathic@2.1.0: {}
 
   encode-registry@3.0.1:
@@ -9747,8 +9738,6 @@ snapshots:
   jose@6.2.4: {}
 
   joycon@3.1.1: {}
-
-  js-tokens@10.0.0: {}
 
   js-tokens@10.0.3: {}
 
@@ -11408,7 +11397,7 @@ snapshots:
     dependencies:
       utf8-byte-length: 1.0.5
 
-  tsdown@0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.5.7)(unrun@0.3.1):
+  tsdown@0.23.11(@arethetypeswrong/core@0.18.5)(@tsdown/css@0.23.11)(publint@0.3.25)(tsx@4.23.15)(typescript@6.0.3)(unplugin-unused@0.6.0)(unrun@0.3.1):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -11430,7 +11419,7 @@ snapshots:
       publint: 0.3.25
       tsx: 4.23.15
       typescript: 6.0.3
-      unplugin-unused: 0.5.7(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.2.2)
+      unplugin-unused: 0.6.0(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.2.2)
       unrun: 0.3.1
     transitivePeerDependencies:
       - '@volar/typescript'
@@ -11587,11 +11576,11 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  unplugin-unused@0.5.7(esbuild@0.28.2)(rolldown@1.2.8)(vite@8.2.2):
+  unplugin-unused@0.6.0(esbuild@0.28.2)(rolldown@1.2.8)(vite@8.2.2):
     dependencies:
-      empathic: 2.0.1
+      empathic: 2.1.0
       escape-string-regexp: 5.0.0
-      js-tokens: 10.0.0
+      js-tokens: 10.0.3
       unplugin: 3.3.0(esbuild@0.28.2)(rolldown@1.2.8)(vite@8.2.2)
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -11604,11 +11593,11 @@ snapshots:
       - vite
       - webpack
 
-  unplugin-unused@0.5.7(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.2.2):
+  unplugin-unused@0.6.0(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.2.2):
     dependencies:
-      empathic: 2.0.1
+      empathic: 2.1.0
       escape-string-regexp: 5.0.0
-      js-tokens: 10.0.0
+      js-tokens: 10.0.3
       unplugin: 3.3.0(esbuild@0.28.2)(rolldown@1.5.1)(vite@8.2.2)
     transitivePeerDependencies:
       - '@farmfe/core'
