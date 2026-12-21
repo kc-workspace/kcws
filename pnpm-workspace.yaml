@@ -49,17 +49,24 @@ overrides:
   picomatch@<2.3.2: ^2.3.2
   ## @vitest/ui>tinyglobby>picomatch
   picomatch@>=4.0.0 <4.0.4: ^4.0.4
+  ## kcconfigs__textlint>textlint>@modelcontextprotocol/sdk>express>qs
+  qs@>=6.7.0 <6.16.1: ^6.16.1
+  ## kcconfigs__typedoc>tsdown>@arethetypeswrong/core>semver
+  semver@>=7.0.0 <7.8.6: ^7.8.6
   ## commitizen>inquirer>external-editor>tmp
   tmp@<0.2.7: ^0.2.7
   ## typedoc>yaml
   yaml@>=2.0.0 <2.8.3: ^2.8.3
   ## @actions/core>@actions/http-client>undici
-  undici@<6.28.1: ^6.28.1
+  undici@<6.29.1: ^6.29.1
   ## typedoc-theme-oxide>cheerio>undici
-  undici@>=7.0.0 <7.29.0: ^7.29.0
+  undici@>=7.0.0 <7.30.1: ^7.30.1
   ## vitest>vite (peer)
   ## vitest>@vitest/mocker>vite
   vite@>=8.0.0 <8.0.16: ^8.0.16
+  ## tsdown>unplugin-unused>unplugin>vite
+  ## vitest>vite (peer)
+  vite@>=8.2.0 <8.2.6: ^8.2.6
   ## kcconfigs__commitlint>@pnpm/workspace.find-packages>...>adm-zip
   adm-zip@<0.6.1: ^0.6.1
 

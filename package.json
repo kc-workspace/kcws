@@ -20,9 +20,9 @@
 		"commit": "git-cz"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.7",
-		"@commitlint/cli": "21.2.4",
-		"@commitlint/cz-commitlint": "21.2.4",
+		"@biomejs/biome": "2.6.11",
+		"@commitlint/cli": "21.3.0",
+		"@commitlint/cz-commitlint": "21.3.0",
 		"@kcconfigs/biome": "workspace:",
 		"@kcconfigs/commitlint": "workspace:",
 		"@kcconfigs/lefthook": "workspace:",
@@ -30,21 +30,21 @@
 		"@kcconfigs/typedoc": "workspace:",
 		"@kcconfigs/vitest": "workspace:",
 		"@ls-lint/ls-lint": "2.3.2",
-		"@vitest/coverage-v8": "5.1.0",
-		"@vitest/ui": "5.1.0",
+		"@vitest/coverage-v8": "5.1.2",
+		"@vitest/ui": "5.1.2",
 		"commitizen": "4.3.2",
 		"inquirer": "^12.11.1",
-		"lefthook": "2.2.2",
-		"rimraf": "6.1.4",
+		"lefthook": "2.3.3",
+		"rimraf": "6.1.5",
 		"typedoc": "0.28.20",
 		"typedoc-github-theme": "0.4.0",
-		"typedoc-plugin-dt-links": "2.0.79",
+		"typedoc-plugin-dt-links": "2.0.86",
 		"typedoc-plugin-extras": "4.0.1",
 		"typedoc-plugin-include-example": "3.0.2",
 		"typedoc-plugin-mdn-links": "5.1.1",
 		"typedoc-plugin-missing-exports": "4.1.4",
 		"typescript": "6.0.3",
-		"vitest": "5.1.0"
+		"vitest": "5.1.2"
 	},
 	"config": {
 		"commitizen": {

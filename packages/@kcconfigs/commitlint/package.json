@@ -20,15 +20,15 @@
 		"yaml": "2.9.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.7",
-		"@commitlint/config-conventional": "21.2.4",
-		"@commitlint/types": "21.2.3",
+		"@biomejs/biome": "2.6.11",
+		"@commitlint/config-conventional": "21.3.0",
+		"@commitlint/types": "21.3.0",
 		"@kcconfigs/biome": "workspace:*",
 		"@kcconfigs/tsconfig": "workspace:*",
 		"@kcconfigs/tsdown": "workspace:*",
 		"@kcconfigs/vitest": "workspace:*",
-		"tsdown": "0.23.5",
-		"vitest": "5.1.0"
+		"tsdown": "0.23.11",
+		"vitest": "5.1.2"
 	},
 	"main": "./dist/index.js",
 	"types": "./dist/index.d.cts",
