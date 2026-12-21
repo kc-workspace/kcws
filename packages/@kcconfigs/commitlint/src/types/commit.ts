@@ -26,17 +26,7 @@ export type TypeMode = "standard" | "minimal" | string[] | TypeObject
  * Commit types included in the `"standard"` type mode.
  */
 export type StandardType =
-	| "feat"
-	| "perf"
-	| "fix"
-	| "docs"
-	| "test"
-	| "style"
-	| "build"
-	| "refactor"
-	| "ci"
-	| "chore"
-	| "revert"
+	"feat" | "perf" | "fix" | "docs" | "test" | "style" | "build" | "refactor" | "ci" | "chore" | "revert"
 
 /**
  * Commit types included in the `"minimal"` type mode.
