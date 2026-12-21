@@ -18,7 +18,7 @@
 		"@arethetypeswrong/core": "0.18.5",
 		"@kcinternals/config-builder": "workspace:*",
 		"publint": "0.3.25",
-		"tsdown": "0.23.5",
+		"tsdown": "0.23.11",
 		"unplugin-unused": "0.5.7",
 		"unrun": "0.3.1"
 	},
