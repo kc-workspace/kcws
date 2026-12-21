@@ -1,6 +1,6 @@
 {
 	"name": "@kcconfigs/tsconfig",
-	"version": "2.1.5",
+	"version": "2.1.6",
 	"description": "Shared tsconfig.json",
 	"scripts": {
 		"fix": "biome check --fix --unsafe",

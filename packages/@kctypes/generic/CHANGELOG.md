@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.1](https://github.com/kc-workspace/kcws/compare/@kctypes/generic+v3.1.0...@kctypes/generic+v3.1.1) (2026-12-21)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump vitest packages from 5.1.0 to 5.1.2 ([83b6216](https://github.com/kc-workspace/kcws/commit/83b6216f31a66fdf3c6483d0a6c2cc182bd7587b))
+* **deps:** batch dependency upgrades and audit fixes ([5846ddd](https://github.com/kc-workspace/kcws/commit/5846ddddb73f63e88e8c499e5dd2999af5071367))
+
 ## [3.1.0](https://github.com/kc-workspace/kcws/compare/@kctypes/generic+v3.0.1...@kctypes/generic+v3.1.0) (2026-11-05)
 
 
