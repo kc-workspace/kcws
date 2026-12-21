@@ -11,7 +11,7 @@
 		"@kcconfigs/tsdown": "workspace:*",
 		"@tsdown/css": "0.23.11",
 		"lightningcss": "1.33.0",
-		"sass-embedded": "1.108.2",
+		"sass-embedded": "2.2.0",
 		"tsdown": "0.23.11"
 	},
 	"main": "./dist/index.css",
