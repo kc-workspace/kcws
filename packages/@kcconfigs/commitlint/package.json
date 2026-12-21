@@ -21,8 +21,8 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
-		"@commitlint/config-conventional": "21.2.4",
-		"@commitlint/types": "21.2.3",
+		"@commitlint/config-conventional": "21.3.0",
+		"@commitlint/types": "21.3.0",
 		"@kcconfigs/biome": "workspace:*",
 		"@kcconfigs/tsconfig": "workspace:*",
 		"@kcconfigs/tsdown": "workspace:*",
