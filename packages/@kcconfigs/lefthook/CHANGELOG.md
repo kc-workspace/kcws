@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.2.5](https://github.com/kc-workspace/kcws/compare/@kcconfigs/lefthook+v0.2.4...@kcconfigs/lefthook+v0.2.5) (2026-12-21)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+* **deps-dev:** bump @biomejs/biome from 2.6.7 to 2.6.11 ([035863f](https://github.com/kc-workspace/kcws/commit/035863fe70598440cb971c0379d8798fc7d6594e))
+* **deps:** batch dependency upgrades and audit fixes ([5846ddd](https://github.com/kc-workspace/kcws/commit/5846ddddb73f63e88e8c499e5dd2999af5071367))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+
 ## [0.2.4](https://github.com/kc-workspace/kcws/compare/@kcconfigs/lefthook+v0.2.3...@kcconfigs/lefthook+v0.2.4) (2026-11-06)
 
 

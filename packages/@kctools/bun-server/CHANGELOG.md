@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.4.8](https://github.com/kc-workspace/kcws/compare/@kctools/bun-server+v0.4.7...@kctools/bun-server+v0.4.8) (2026-12-21)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+* **deps-dev:** bump @biomejs/biome from 2.6.7 to 2.6.11 ([035863f](https://github.com/kc-workspace/kcws/commit/035863fe70598440cb971c0379d8798fc7d6594e))
+* **deps-dev:** bump vitest packages from 5.1.0 to 5.1.2 ([83b6216](https://github.com/kc-workspace/kcws/commit/83b6216f31a66fdf3c6483d0a6c2cc182bd7587b))
+* **deps:** batch dependency upgrades and audit fixes ([5846ddd](https://github.com/kc-workspace/kcws/commit/5846ddddb73f63e88e8c499e5dd2999af5071367))
+* **deps:** bump @types/bun from 1.4.4 to 1.5.0 ([df76ea2](https://github.com/kc-workspace/kcws/commit/df76ea2076d1c0edae3f3d432ccff00e78cf2c7f))
+* **deps:** bump commander from 15.0.0 to 15.1.0 ([#309](https://github.com/kc-workspace/kcws/issues/309)) ([97e07db](https://github.com/kc-workspace/kcws/commit/97e07db82a9fb4590e098cc896a711b5e8c53148))
+* **deps:** bump tsdown and @tsdown/css from 0.23.5 to 0.23.11 ([85b3c22](https://github.com/kc-workspace/kcws/commit/85b3c228285ffce72bb0a0c78f7f781c4aa56c0b))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+    * @kcconfigs/tsconfig bumped to 2.1.6
+    * @kcconfigs/tsdown bumped to 0.4.7
+    * @kcconfigs/vitest bumped to 0.4.7
+
 ## [0.4.7](https://github.com/kc-workspace/kcws/compare/@kctools/bun-server+v0.4.6...@kctools/bun-server+v0.4.7) (2026-11-06)
 
 

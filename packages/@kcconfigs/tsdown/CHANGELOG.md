@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.4.7](https://github.com/kc-workspace/kcws/compare/@kcconfigs/tsdown+v0.4.6...@kcconfigs/tsdown+v0.4.7) (2026-12-21)
+
+
+### Performance Improvements
+
+* **deps-dev:** bump @biomejs/biome from 2.6.5 to 2.6.7 ([#308](https://github.com/kc-workspace/kcws/issues/308)) ([d87c60f](https://github.com/kc-workspace/kcws/commit/d87c60fff9bbdc54d9ba5fa3090c96dd3f4ce567))
+* **deps-dev:** bump @biomejs/biome from 2.6.7 to 2.6.11 ([035863f](https://github.com/kc-workspace/kcws/commit/035863fe70598440cb971c0379d8798fc7d6594e))
+* **deps:** batch dependency upgrades and audit fixes ([5846ddd](https://github.com/kc-workspace/kcws/commit/5846ddddb73f63e88e8c499e5dd2999af5071367))
+* **deps:** bump tsdown and @tsdown/css from 0.23.5 to 0.23.11 ([85b3c22](https://github.com/kc-workspace/kcws/commit/85b3c228285ffce72bb0a0c78f7f781c4aa56c0b))
+* **deps:** bump unplugin-unused from 0.5.7 to 0.6.0 ([7f0d902](https://github.com/kc-workspace/kcws/commit/7f0d9026cae4aae40cbaa8697d8d4643a878ee95))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @kcinternals/config-builder bumped to 0.3.7
+  * devDependencies
+    * @kcconfigs/biome bumped to 4.2.3
+    * @kcconfigs/tsconfig bumped to 2.1.6
+
 ## [0.4.6](https://github.com/kc-workspace/kcws/compare/@kcconfigs/tsdown+v0.4.5...@kcconfigs/tsdown+v0.4.6) (2026-11-06)
 
 
