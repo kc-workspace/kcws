@@ -369,8 +369,8 @@ importers:
         specifier: workspace:*
         version: link:../../@kctypes/generic
       '@types/bun':
-        specifier: ^1.4.4
-        version: 1.4.4
+        specifier: ^1.5.0
+        version: 1.5.0
       '@types/node':
         specifier: ^24.0.0
         version: 24.19.2
@@ -429,7 +429,7 @@ importers:
         version: 1.4.1(typedoc@0.28.20)
       typedoc-plugin-dt-links:
         specifier: ^2.0.0
-        version: 2.0.86(typedoc@0.28.20)
+        version: 2.0.85(typedoc@0.28.20)
       typedoc-plugin-extras:
         specifier: ^4.0.0
         version: 4.0.1(typedoc@0.28.20)
@@ -2436,9 +2436,6 @@ packages:
       sass-embedded:
         optional: true
 
-  '@types/bun@1.4.4':
-    resolution: {integrity: sha512-9wkRDXUXK124pEnAutE6n/l18j+i9GC5IAHK8TmX/2nlySETmky0OU6yL5U8pW1AoKh++AN9auDCr647BfurjQ==}
-
   '@types/bun@1.5.0':
     resolution: {integrity: sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ==}
 
@@ -2743,9 +2740,6 @@ packages:
 
   builtins@5.1.0:
     resolution: {integrity: sha512-SW9lzGTLvWTP1AY8xeAMZimqDrIaSdLQUcVr9DMef51niJ022Ri87SwRRKYm4A6iHfkPaiVUu/Duw2Wc4J7kKg==}
-
-  bun-types@1.4.4:
-    resolution: {integrity: sha512-yjrJh5oGX7mMPKGd19YXyIjmEuj4G4zNC30bs7PM9Az7NQ3ndF3j6hbeRdvJTRQEhJ/FYQwW0a2moweEi2hMxQ==}
 
   bun-types@1.5.0:
     resolution: {integrity: sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w==}
@@ -5727,6 +5721,11 @@ packages:
     peerDependencies:
       typedoc: ^0.25.13 || ^0.26.x || ^0.27.x || ^0.28.x
 
+  typedoc-plugin-dt-links@2.0.85:
+    resolution: {integrity: sha512-Z0WZrLnuVHiP1m46myjmyVAav9sK0N4UGmckkkvyzAbFAoLVocVAyQDB/9bEphBBkNB2kShre4yHGcyejvSttw==}
+    peerDependencies:
+      typedoc: 0.28.x
+
   typedoc-plugin-dt-links@2.0.86:
     resolution: {integrity: sha512-HNCBRKvFNmlr8a6+kzxQ32cooYfpQEzDOPV4pMtPnyROoarfD+nCa/Y6jRhsi3K/doeNkX6G4xFLrkvcOD/egg==}
     peerDependencies:
@@ -8310,10 +8309,6 @@ snapshots:
       - tsx
       - yaml
 
-  '@types/bun@1.4.4':
-    dependencies:
-      bun-types: 1.4.4
-
   '@types/bun@1.5.0':
     dependencies:
       bun-types: 1.5.0
@@ -8625,11 +8620,6 @@ snapshots:
   builtins@5.1.0:
     dependencies:
       semver: 7.8.6
-
-  bun-types@1.4.4:
-    dependencies:
-      '@types/node': 24.19.2
-      undici-types: 7.24.6
 
   bun-types@1.5.0:
     dependencies:
@@ -11520,6 +11510,10 @@ snapshots:
   typedoc-material-theme@1.4.1(typedoc@0.28.20):
     dependencies:
       '@material/material-color-utilities': 0.3.0
+      typedoc: 0.28.20(typescript@6.0.3)
+
+  typedoc-plugin-dt-links@2.0.85(typedoc@0.28.20):
+    dependencies:
       typedoc: 0.28.20(typescript@6.0.3)
 
   typedoc-plugin-dt-links@2.0.86(typedoc@0.28.20):
